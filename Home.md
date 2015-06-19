@@ -14,6 +14,6 @@ Commons
 - Encommuns.org
 - Lille.encommuns.org
 - communs.lafabriquedesmobilites.fr
-- Lomme.encommuns.org -> A migrer
+- Lomme.encommuns.org -> A migrer vers lomme.initiative.place
 - boulogne.encommuns.org
 
