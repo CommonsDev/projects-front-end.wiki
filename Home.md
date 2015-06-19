@@ -4,9 +4,9 @@ List of platform deployed with this project front end :
 
 Projets
 
-- imagination.apps.patapouf.org
-- Bretagne.initiative.place
-- nord.tiers-lieux.org
+- imagination.apps.patapouf.org (Accompagnement)
+- Bretagne.initiative.place (Generic model)
+- nord.tiers-lieux.org (Accompagnement)
 
 
 Commons 
