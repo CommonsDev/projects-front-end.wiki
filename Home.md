@@ -10,12 +10,12 @@ Projets sociaux
 
 Commons 
 
-- http://Encommuns.org (Modèle de fiche Unisson / Base "encommuns" + Jekyll)
-- http://Lille.encommuns.org (Modèle de fiche Unisson / Base "encommuns" + Jekyll)
-- http://communs.lafabriquedesmobilites.fr (Modèle de fiche Unisson / Base "encommuns" + Jekyll)
+- http://Encommuns.org -> http://github.com/encommuns/encommuns.github.io (Modèle de fiche Unisson / Base "encommuns" + Jekyll)
+- http://Lille.encommuns.org  http://github.com/lilleencommuns/lilleencommuns.github.io  (Modèle de fiche Unisson / Base "encommuns" + Jekyll)
+- http://communs.lafabriquedesmobilites.fr  (Modèle de fiche Unisson / Base "encommuns" + Jekyll)
 - http://Lomme.encommuns.org -> A migrer vers lomme.initiative.place (Modèle de fiche Unisson / Base "encommuns" + Jekyll)
-- boulogne.encommuns.org (Modèle de fiche Unisson / Base "encommuns" + Jekyll)
+- boulogne.encommuns.org  https://github.com/InitiativeBoulogne/initiativeboulogne.github.io  (Modèle de fiche Unisson / Base "encommuns" + Jekyll)
 
 Projets entreprenauriaux autour de communs
 
-- http://accompagnementfabmob.github.io/ (Modèle de fiche accompagnement / Jekyll)
+- (test) http://accompagnementfabmob.github.io/ (Modèle de fiche accompagnement / Jekyll)
