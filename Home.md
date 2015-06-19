@@ -26,13 +26,13 @@ Business projects around commons
 Don't forget to change the settings in your fork :
 
 projectSheetTemplateSlug: 
-# Specific question template to use
+->  Specific question template to use
 
 defaultSiteTags: [],  # comma-separated list of site tags
-# Default Tag used to filter projects visible on your website
+->  Default Tag used to filter projects visible on your website
 
 editorialSuggestedTags : ['tag1', 'tag2'],
-# List of tags suggested instead of most popular ones
+-> List of tags suggested instead of most popular ones
 
 defaultResultLimit : 25,
-# nb of results loaded by default in projects list page
+-> nb of results loaded by default in projects list page
