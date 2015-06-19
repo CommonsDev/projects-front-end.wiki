@@ -4,7 +4,7 @@ List of platform deployed with this project front end :
 
 Social Innovation projects
 
-- http://imagination.apps.patapouf.org (Modèle de fiche Accompagnement/ Pas Jekyll)
+- (staging) http://imagination.apps.patapouf.org (Modèle de fiche Accompagnement/ Pas Jekyll)
 - http://Bretagne.initiative.place (Modèle de fiche Generic model / Pas Jekyll)
 - http://nord.tiers-lieux.org (Modèle de fiche accompagnement / Pas jekyll)
 
