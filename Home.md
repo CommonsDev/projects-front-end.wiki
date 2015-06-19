@@ -2,7 +2,7 @@ Welcome to the projects-front-end wiki!
 
 List of platform deployed with this project front end :
 
-Projets sociaux
+Social Innovation projects
 
 - http://imagination.apps.patapouf.org (Modèle de fiche Accompagnement/ Pas Jekyll)
 - http://Bretagne.initiative.place (Modèle de fiche Generic model / Pas Jekyll)
@@ -16,6 +16,6 @@ Commons
 - http://Lomme.encommuns.org -> A migrer vers lomme.initiative.place (Modèle de fiche Unisson / Base "encommuns" + Jekyll)
 - boulogne.encommuns.org  https://github.com/InitiativeBoulogne/initiativeboulogne.github.io  (Modèle de fiche Unisson / Base "encommuns" + Jekyll)
 
-Projets entreprenauriaux autour de communs
+Business projects around commons
 
 - (test) http://accompagnementfabmob.github.io/ (Modèle de fiche accompagnement / Jekyll)
