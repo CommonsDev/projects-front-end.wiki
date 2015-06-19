@@ -18,4 +18,4 @@ Commons
 
 Projets entreprenauriaux autour de communs
 
-- http://accompagnement.github.io (Modèle de fiche accompagnement / Jekyll)
+- http://accompagnementfabmob.github.io/ (Modèle de fiche accompagnement / Jekyll)
