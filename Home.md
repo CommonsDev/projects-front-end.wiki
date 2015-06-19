@@ -1,0 +1,19 @@
+Welcome to the projects-front-end wiki!
+
+List of platform deployed with this project front end :
+
+Projets
+
+- imagination.apps.patapouf.org
+- Bretagne.initiative.place
+- nord.tiers-lieux.org
+
+
+Commons 
+
+- Encommuns.org
+- Lille.encommuns.org
+- communs.lafabriquedesmobilites.fr
+- Lomme.encommuns.org -> A migrer
+- boulogne.encommuns.org
+
