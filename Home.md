@@ -4,7 +4,7 @@ List of platform deployed with this project front end :
 
 Innovation projects
 
-- http://projets.lafabriquedesmobilites.org (Modèle de fiche "Accompagnement")
+- http://projets.lafabriquedesmobilites.fr (Modèle de fiche "Accompagnement")
 - http://Bretagne.initiative.place (Modèle de fiche Generic model)
 - http://nord.tiers-lieux.org (Modèle de fiche "Accompagnement")
 
